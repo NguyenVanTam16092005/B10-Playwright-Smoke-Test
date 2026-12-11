@@ -1,0 +1,20 @@
+{
+  "name": "b10_smoketest",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test smoke.spec.ts",
+    "test:chromium": "playwright test --project=chromium",
+    "test:problem": "playwright test problem-user.spec.ts --project=chromium",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
